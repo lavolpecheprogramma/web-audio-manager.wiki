@@ -1,4 +1,3 @@
-# WAM - Web Audio Manager
 WAM is a small, flexible and dependency free library that helps you manage sounds on your website!
 
 ## Basic config
