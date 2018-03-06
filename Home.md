@@ -4,3 +4,7 @@ WAM is a small, flexible and dependency free library that helps you manage sound
 ## Live Demo
 
 https://lavolpecheprogramma.github.io/web-audio-manager
+
+## Documentation
+
+Start reading how setup your first webapp with WebAudioManager -> https://github.com/lavolpecheprogramma/web-audio-manager/wiki/Basic-and-advanced-config
