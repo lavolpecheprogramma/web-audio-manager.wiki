@@ -1,5 +1,5 @@
 ### Constructor
-Return the instance of AudioTrack.
+Return the instance of GroupTrack.
 Audio context required.
 
 
